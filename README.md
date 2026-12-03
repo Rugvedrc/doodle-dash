@@ -1,4 +1,9 @@
-# Doodle Dash 🏎️🦆
+# Doodle Dash: Three.js Browser Racing Game with AI-Generated 3D Models
+
+<!-- overview -->
+**Doodle Dash is a free browser racing game** made with Three.js and plain JavaScript. **[Play now](https://rugvedrc.github.io/doodle-dash/)**
+
+<!-- /overview -->
 
 A tiny toy-car racer on a giant desk, playable in the browser on desktop and mobile.
 
@@ -60,3 +65,19 @@ models/*.glb      Vi3W-generated models
 ---
 
 Game by Rugved Chandekar · 3D models by Vi3W
+
+## FAQ
+
+### Where can I play?
+
+At [rugvedrc.github.io/doodle-dash](https://rugvedrc.github.io/doodle-dash/), on desktop or mobile.
+
+### Were the 3D models made with AI?
+
+Yes. The car, pencil, duck and star were generated with Vi3W.
+
+## Author
+
+Built by **[Rugved Rajesh Chandekar](https://rugved.me/)** ([@Rugvedrc](https://github.com/Rugvedrc)), AI/ML and backend engineer in Bengaluru, India.
+
+[Website](https://rugved.me/) · [LinkedIn](https://linkedin.com/in/rugvedchandekar) · [Google Scholar](https://scholar.google.co.in/citations?user=ujRXbHoAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-4584-0541)
